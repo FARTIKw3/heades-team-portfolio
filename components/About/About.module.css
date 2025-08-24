@@ -1,0 +1,72 @@
+.hero__styts {
+  max-width: 453px;
+  display: flex;
+  margin-top: 20px;
+  gap: 85px;
+}
+.hero__styts__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.hero__styts__number {
+  font-size: 18px;
+  color: #45a29e;
+  font-family: "Wattauchimma";
+}
+.hero__styts__text {
+  color: #7f7a7a;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.about {
+  max-width: 1280px;
+  margin: 128px auto 0;
+  background-color: #211f20;
+  padding: 38px 40px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.about__info {
+  max-width: 650px;
+  width: 100%;
+}
+.about__title {
+  font-size: 48px;
+  color: #66fcf1;
+  font-weight: 800;
+}
+.about__title__des {
+  font-size: 36px;
+  color: #45a29e;
+  font-weight: 700;
+}
+.about__des {
+  font-size: 24px;
+  font-weight: 700;
+  color: #f9f7f8;
+  line-height: 35px;
+}
+@media (max-width: 940px) {
+  .about__photo {
+    display: none;
+  }
+  .about {
+    justify-content: center;
+  }
+}
+@media (max-width: 720px) {
+  .about__title__des {
+    font-size: 28px;
+  }
+  .about__des {
+    font-size: 16px;
+    line-height: auto;
+  }
+  .hero__styts {
+    gap: 60px;
+  }
+}

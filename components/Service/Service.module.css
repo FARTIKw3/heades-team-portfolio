@@ -1,0 +1,49 @@
+.service {
+  max-width: 1280px;
+  margin: 128px auto 0;
+}
+.serviceСontainer {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  align-items: center;
+}
+.serviceСard {
+  max-width: 380px;
+  width: 100%;
+  padding: 21px 32px;
+  background-color: #45a29e;
+  font-family: "Wattauchimma";
+  color: #fff;
+  border-radius: 24px;
+}
+.serviceCardSpan {
+  font-size: 64px;
+  font-weight: 600;
+}
+.serviceCardTitle {
+  font-size: 32px;
+}
+.serviceCardList {
+  margin-left: 20px;
+}
+.serviceCardListItem {
+  line-height: 22px;
+  font-size: 24px;
+}
+.serviceText {
+  max-width: 510px;
+  width: 100%;
+  margin: 22px auto 0;
+  font-size: 14px;
+  color: #fff;
+  font-weight: 600;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .serviceСontainer {
+    flex-direction: column;
+  }
+}
